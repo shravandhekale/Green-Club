@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TCET Green Club | Grow · Protect · Sustain</title>
+<meta name="description" content="TCET Green Club, a student-led sustainability club at Thakur College of Engineering and Technology, Mumbai. Est. August 2023.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#EDF3E6;--sf:#fff;--ink:#17301F;--mut:#4d6455;--moss:#1F4A30;--leaf:#2f8a4a;--sp:#B9DE84;--line:#c9d9c1;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0F1D14;--sf:#16291c;--ink:#E6F0DE;--mut:#9db8a4;--moss:#B9DE84;--leaf:#5fc07a;--line:#294632;--on:#0F1D14}}
+*{box-sizing:border-box}html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 'Instrument Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}:focus-visible{outline:3px solid var(--leaf);outline-offset:3px;border-radius:6px}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:16px;height:58px}
+nav b{font:800 1.1rem 'Bricolage Grotesque',sans-serif;margin-right:auto;color:var(--moss)}
+nav a{text-decoration:none;font-weight:500;font-size:.92rem}nav a:hover{color:var(--leaf)}
+@media(max-width:900px){nav a.h{display:none}}
+.btn{font:600 1rem 'Instrument Sans',sans-serif;border:0;border-radius:999px;padding:12px 22px;background:var(--moss);color:var(--on);cursor:pointer;text-decoration:none;display:inline-block;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.g{background:transparent;color:var(--ink);border:2px solid var(--moss)}
+.chip{border:2px solid var(--line);background:var(--sf);color:var(--ink);border-radius:999px;padding:7px 14px;font:500 .9rem 'Instrument Sans',sans-serif;cursor:pointer}
+.chip:hover{border-color:var(--leaf)}.chip[aria-pressed=true],.chip.on{background:var(--leaf);border-color:var(--leaf);color:#fff}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:46px 0 20px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+.badge{display:inline-block;background:var(--sp);color:#17301F;border-radius:999px;padding:5px 14px;font-weight:600;font-size:.85rem;margin-bottom:16px}
+.hero h1{font-size:clamp(2.6rem,7vw,4.8rem);font-weight:800;color:var(--moss);letter-spacing:-.02em}
+.hero p{max-width:50ch;color:var(--mut);font-size:1.08rem;margin:16px 0 22px}
+.hero .btn{margin:0 8px 8px 0}.sub{font-weight:600;color:var(--leaf);font-size:.92rem;margin-top:8px}
+.ph{position:relative;border-radius:24px;overflow:hidden;display:grid;place-items:center;background:linear-gradient(135deg,#2f8a4a,#B9DE84);min-height:220px;color:#17301F;font-size:4rem}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+section{padding:50px 0}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);color:var(--moss);margin-bottom:10px}
+.kick{font-weight:600;color:var(--leaf);font-size:.9rem;margin-bottom:6px}
+.lead{color:var(--mut);max-width:62ch;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--sf);border:1px solid var(--line);border-radius:20px;padding:20px}
+.card i{font:800 1.6rem 'Bricolage Grotesque',sans-serif;color:var(--leaf);font-style:normal}
+.card h3{font-size:1.15rem;margin:4px 0 6px}.card p{margin:0;color:var(--mut);font-size:.95rem}
+.collab{background:var(--moss);color:var(--on)}.collab p,.collab h3{color:inherit}.collab p{opacity:.9}
+.split{display:grid;grid-template-columns:260px 1fr;gap:18px}
+@media(max-width:760px){.split{grid-template-columns:1fr}}
+.list{display:flex;flex-direction:column;gap:8px}@media(max-width:760px){.list{flex-direction:row;flex-wrap:wrap}}
+.list .chip{text-align:left;border-radius:14px;padding:11px 14px}
+.det{padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+@media(max-width:760px){.det{grid-template-columns:1fr}}
+.det h3{font-size:1.7rem;margin:6px 0 8px}.det p{color:var(--mut);margin:0}
+.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{background:var(--sp);color:#17301F;border-radius:999px;padding:3px 11px;font-size:.8rem;font-weight:600}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.ev h3{font-size:1.25rem;margin:8px 0 2px}.ev .m{color:var(--leaf);font-weight:600;font-size:.92rem}
+.ev ul{margin:10px 0;padding-left:18px;color:var(--mut);font-size:.92rem}.ev .ft{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;font-size:.88rem;color:var(--mut)}
+.ev .btn{padding:8px 16px;font-size:.9rem}
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px solid var(--sp)}
+.tl li{position:relative;padding:0 0 16px 18px}.tl li:before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--leaf);border:3px solid var(--bg)}
+.tl time{font:700 .92rem 'Bricolage Grotesque',sans-serif;color:var(--leaf)}.tl h3{font-size:1.1rem}
+.pr b{display:block;font-size:.8rem;color:var(--leaf);margin-top:10px}.pr .tm{font-size:.85rem;color:var(--mut);margin-top:6px}
+.search{width:100%;max-width:380px;font:400 1rem 'Instrument Sans',sans-serif;padding:11px 16px;border-radius:999px;border:2px solid var(--line);background:var(--sf);color:var(--ink);margin-bottom:16px}
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:12px}
+.mem{background:var(--sf);border:1px solid var(--line);border-radius:18px;padding:14px 16px;display:flex;gap:12px;align-items:center}
+.av{flex:none;width:44px;height:44px;border-radius:50%;background:var(--sp);color:#17301F;display:grid;place-items:center;font:800 1.05rem 'Bricolage Grotesque',sans-serif}
+.mem b{display:block;line-height:1.25}.mem span{display:block;font-size:.86rem;color:var(--mut);line-height:1.35}
+.mem.fac{grid-column:1/-1;background:var(--moss);color:var(--on)}.mem.fac span{color:inherit;opacity:.9}
+.bar{height:14px;background:var(--line);border-radius:99px;overflow:hidden;margin:10px 0}
+.bar div{height:100%;width:0;background:var(--leaf);transition:width .4s}
+.ch{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;border-radius:16px;margin-bottom:10px;padding:14px 16px}
+.ch b{display:block}.ch span{font-size:.88rem;opacity:.85}
+.bd{text-align:center;opacity:.4;transition:.3s}.bd.on{opacity:1;border-color:var(--leaf)}.bd div{font-size:2rem}
+.mapw{display:grid;grid-template-columns:1.3fr 1fr;gap:18px;align-items:start}
+@media(max-width:820px){.mapw{grid-template-columns:1fr}}
+.mapw svg{width:100%;background:var(--sf);border:1px solid var(--line);border-radius:20px}
+.pin{cursor:pointer}.pin text{font:700 13px 'Instrument Sans',sans-serif;fill:#fff;pointer-events:none}.pin.on circle{stroke:var(--ink);stroke-width:3}
+.join{background:var(--moss);color:var(--on);border-radius:28px;padding:38px;display:grid;grid-template-columns:.9fr 1.1fr;gap:30px}
+@media(max-width:820px){.join{grid-template-columns:1fr;padding:24px}}
+.join h2{color:inherit}.join p,.join ol{opacity:.92}.join a{font-weight:600}
+form{display:grid;gap:12px}label{font-weight:600;font-size:.9rem;display:grid;gap:5px}
+input,select,textarea{font:400 1rem 'Instrument Sans',sans-serif;padding:11px 13px;border-radius:12px;border:2px solid transparent;background:#fff;color:#17301F;width:100%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:520px){.two{grid-template-columns:1fr}}
+.join .chip{background:rgba(255,255,255,.12);color:inherit;border-color:rgba(255,255,255,.4)}.join .chip[aria-pressed=true]{background:#B9DE84;color:#17301F;border-color:#B9DE84}
+.join .btn{background:#17301F;color:#E6F0DE}
+@media(prefers-color-scheme:dark){.join .btn{background:#0F1D14}.join .chip{border-color:rgba(0,0,0,.35)}.join .chip[aria-pressed=true]{background:#17301F;color:#E6F0DE;border-color:#17301F}}
+.err{font-size:.88rem;min-height:1.2em;font-weight:700}.ok{text-align:center;align-self:center}.ok h3{font-size:1.8rem}
+footer{padding:30px 0 40px;color:var(--mut);font-size:.92rem;border-top:1px solid var(--line)}footer a{color:var(--leaf);font-weight:600}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>🌿 TCET Green Club</b><a class="h" href="#about">About</a><a class="h" href="#initiatives">Initiatives</a><a class="h" href="#events">Events</a><a class="h" href="#projects">Projects</a><a class="h" href="#team">Team</a><a class="h" href="#challenges">Challenges</a><a class="h" href="#map">Map</a><a class="btn" style="padding:8px 16px;color:var(--on)" href="#join">Join us</a></div></nav>
+<main class="w">
+<div class="hero" id="home">
+  <div>
+    <span class="badge">Thakur College of Engineering &amp; Technology · Est. Aug 2023</span>
+    <h1>Small Actions. Big Impact.</h1>
+    <p>A student-driven movement at TCET, Kandivali East, building a cleaner, water-wise and biodiverse campus through weekend clean-ups, festival flower recycling and hands-on engineering prototypes.</p>
+    <a class="btn" href="#join">Join the Movement</a><a class="btn g" href="#initiatives">See what we do</a>
+    <div class="sub">Grow · Protect · Sustain</div>
+    <div style="color:var(--mut);font-size:.9rem">In association with UNICEF Maharashtra, CEE &amp; ACWADAM</div>
+  </div>
+  <div class="ph" style="min-height:340px">🌳<img src="images/tree-plantation.png" alt="Students at a campus sapling drive" onerror="this.remove()"></div>
+</div>
+
+<section id="about">
+  <div class="kick">About the club · Since August 2023</div>
+  <h2>Built by TCET students who wanted action beyond posters.</h2>
+  <p class="lead">Founded in August 2023, TCET Green Club brings together engineers from Computer, IT, EXTC, Mechanical, Civil and allied branches to tackle real campus and Mumbai neighbourhood environmental challenges. From sorting 200+ kg of Ganeshotsav flowers into compost to testing soil-moisture drip valves on the East Lawn, every drive blends fieldwork with practical engineering.</p>
+  <h3 style="margin:26px 0 14px">Six focus areas guiding every semester</h3>
+  <div class="grid" id="focus"></div>
+  <h3 style="margin:34px 0 14px">In collaboration with</h3>
+  <div class="grid" id="collab"></div>
+</section>
+
+<section id="initiatives">
+  <div class="kick">Flagship initiatives</div>
+  <h2>Six recurring drives that anchor our calendar.</h2>
+  <p class="lead">Select an initiative to see how it runs.</p>
+  <div class="split"><div class="list" id="ilist" role="tablist"></div><div class="card det" id="idet" role="tabpanel"></div></div>
+</section>
+
+<section id="events">
+  <div class="kick">Drives &amp; calendar</div>
+  <h2>Upcoming drives and field log</h2>
+  <p class="lead">Spot a drive you like? Join the club below and tell us which areas you want to help with.</p>
+  <div class="row" id="evf"></div>
+  <div class="grid" id="evs"></div>
+</section>
+
+<section id="projects">
+  <div class="kick">Student engineering showcase</div>
+  <h2>Hardware and campus systems built by TCET teams.</h2>
+  <div class="row" id="pf" role="group" aria-label="Project detail"></div>
+  <div class="grid" id="pj"></div>
+</section>
+
+<section id="team">
+  <div class="kick">The people behind the club</div>
+  <h2>Working committee</h2>
+  <p class="lead">Search by name, post or branch.</p>
+  <input class="search" id="tq" type="search" placeholder="Try “outreach” or “IT”" aria-label="Search committee">
+  <div class="team" id="tlist"></div>
+  <p id="tnone" style="color:var(--mut)" hidden>No one matches that search. Try a shorter word.</p>
+</section>
+
+<section id="challenges">
+  <div class="kick">Interactive · saved in this browser</div>
+  <h2>Weekly green challenges</h2>
+  <p class="lead">Tick the habits you completed this week to earn Green Points and unlock badges.</p>
+  <div class="card" style="margin-bottom:14px"><b>Your Green Points: <span id="pts">0</span> / 140</b><div class="bar"><div id="pbar"></div></div><button class="chip" id="creset" type="button">Reset week</button></div>
+  <div id="chl"></div>
+  <div class="grid" id="bdg" style="margin-top:14px"></div>
+</section>
+
+<section id="map">
+  <div class="kick">Campus green map</div>
+  <h2>Where our green zones, bins and recharge pits live.</h2>
+  <p class="lead">Tap a numbered pin. The drawing is a simple sketch, not to scale.</p>
+  <div class="mapw"><svg id="svg" viewBox="0 0 600 350" role="group" aria-label="Campus sketch map"></svg><div class="card" id="mdet" aria-live="polite"></div></div>
+</section>
+
+<section id="join" style="padding-top:20px">
+  <div class="join">
+    <div>
+      <h2>Show up for one drive, stay for the community.</h2>
+      <p>No prior experience needed. Whether you want to dig compost pits, shoot reels for Eco Cinema or wire ESP32 soil sensors, there is space on the team.</p>
+      <b>After you register</b>
+      <ol><li>You get added to our semester volunteer broadcast.</li><li>Pick weekend drives that fit your timetable.</li><li>Earn community service and activity documentation.</li></ol>
+      <p>Questions? <a href="mailto:shravandhekale@gmail.com">shravandhekale@gmail.com</a> · <a href="https://wa.me/9320057227">WhatsApp +91 93200 57227</a></p>
+    </div>
+    <form id="form" novalidate>
+      <div class="two"><label>Full name *<input id="fn" autocomplete="name"></label><label>Email *<input id="fe" type="email" autocomplete="email"></label></div>
+      <div class="two"><label>Branch *<select id="fb"><option value="">Choose</option><option>Computer Engineering</option><option>Computer Science &amp; Engineering (Cyber Security)</option><option>Information Technology</option><option>EXTC</option><option>Mechanical</option><option>Civil</option><option>AIML / AI&amp;DS</option><option>IoT / Cyber</option><option>Other</option></select></label>
+      <label>Year *<select id="fy"><option value="">Choose</option><option>FE</option><option>SE</option><option>TE</option><option>BE</option></select></label></div>
+      <label>WhatsApp / phone (optional)<input id="fp" type="tel" autocomplete="tel"></label>
+      <div><b style="font-size:.9rem">Areas you want to contribute to</b><div class="row" id="fa" style="margin:6px 0 0"></div></div>
+      <label>Anything you’d like to build or share? (optional)<textarea id="fm" rows="2"></textarea></label>
+      <div class="err" id="err" role="alert"></div>
+      <button class="btn" id="send" type="submit">Join TCET Green Club</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer><div class="w"><b>TCET Green Club · Grow · Protect · Sustain</b><br>Thakur College of Engineering and Technology, A-Block, Thakur Educational Campus, Shyamnarayan Thakur Marg, Thakur Village, Kandivali (East), Mumbai 400101.<br><a href="https://www.instagram.com/tcet_greenclub/" rel="noopener">@tcet_greenclub</a> · <a href="https://www.linkedin.com/school/thakur-college-of-engineering-and-technology/" rel="noopener">LinkedIn</a> · <a href="mailto:shravandhekale@gmail.com">Email</a> · <a href="https://www.tcetmumbai.in/Green-Club-TCET.html" rel="noopener">Official TCET page</a><br>Collaborators: UNICEF Maharashtra · CEE · ACWADAM. © 2026 TCET Green Club.</div></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+function h(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+const focus=[["Environmental Awareness","Eco Cinema screenings, pledge walls and peer-led climate conversations across engineering branches."],["Waste Management & Recycling","Dry/wet bin audits, Nirmalya floral recovery and Upcycle Utsav craft drives."],["Water & Energy Conservation","Campus tap-flow audits, rainwater recharge tracking and solar student prototypes."],["Biodiversity","Native Maharashtra saplings, pollinator herbs and SGNP buffer-zone clean-ups."],["Sustainable Campus Development","Working with TCET maintenance on compost bays, drip lines and shaded courtyards."],["Student Climate Action","Turning classroom engineering skills into measurable, local environmental stewardship."]];
+const collab=[["UNICEF Maharashtra","Youth climate and coastal action. Connects volunteers with state-wide youth mobilisation, coastal clean-up protocols and community leadership."],["CEE","Centre for Environment Education. Guides awareness campaigns, Nirmalya reuse models and sustainability literacy workshops."],["ACWADAM","Advanced Center for Water Resources Development and Management. Informs our rainwater recharge monitoring and participatory water audits."]];
+const inits=[["🌳","Urban Canopy","Monsoon & winter drives","Tree Plantation Drive","Planting hardy, native Maharashtra species across TCET and Kandivali East, and actually tending them through the summer.","tree-plantation"],["🌼","Festival circularity","Every September–October","Nirmalya Se Navrachana","Collecting Ganeshotsav and Navratri floral offerings from local pandals and turning them into compost, natural dyes and incense.","nirmalya-drive"],["🏖️","Coastal & forest care","Bi-monthly weekends","Beach & Nature Clean-ups","Early-morning drives along Aksa, Versova and the Sanjay Gandhi National Park buffer zone, always paired with waste sorting.","beach-cleanup"],["♻️","Zero-waste craft","Once per semester","Upcycle Utsav","Campus-wide maker fairs where college banners, lab cardboard, e-scrap and old denim become usable stationery and decor.","nature-cleanup"],["🎬","Film & dialogue","Monthly screening","Eco Cinema","Afternoon screenings of climate, water and urban ecology documentaries followed by honest student conversations.","tree-plantation"],["💧","Hydrology & audits","Pre-monsoon & winter","Water Audits","Mapping campus water inflow, RO reject streams, aerator efficiency and monsoon rainwater recharge capacity across TCET blocks.","nirmalya-drive"]];
+const evs=[["2027-01-16","8:30 AM","Plantation","Campus Native Sapling & Mulch Drive","TCET East Lawn & Boundary Belt, Kandivali (E)","Planting 60 native saplings (neem, bakul and jamun) around the east perimeter with bamboo mesh and drip bottles made from reused PET.",["Soil conditioning with hostel kitchen compost","Geo-tagging each sapling for semester-long care","Gloves, trowels and morning lemon water provided"],34],
+["2027-02-07","7:00 AM","Clean-up","Aksa Beach Morning Clean-up & Waste Audit","Aksa Beach North Stretch, Malad West","Early-morning coastal clean-up followed by a 30-minute brand and polymer audit that feeds Mumbai citizen science logs.",["Meet at Kandivali station (East) at 6:15 AM","Segregated collection: plastic, glass, fishing gear","Attendance and community service certificate"],48],
+["2027-02-22","2:00 PM","Circular craft","Upcycle Utsav: Scrap-to-Utility Studio","TCET Quadrangle & Innovation Porch","Turn workshop acrylics, cardboard reels, cotton banners and festival cloth into tote bags, desk organisers and lab signage.",["Open to all branches, no craft experience needed","Best three builds shown in the Central Library foyer","Bring old single-sided A4 sheets for sketchbooks"],25],
+["2027-03-22","10:00 AM","Conservation","World Water Day Campus Audit Walk","Academic Blocks A–D & Rainwater Recharge Pits","Walk the campus with civil and mechanical volunteers to measure tap flow, spot RO reject reuse and inspect percolation pits before monsoon.",["Guided by faculty and ACWADAM methodology","Hands-on flow-rate and TDS meter testing","Findings compiled into the annual campus water brief"],30]];
+const past=[["24 – 31 Jul 2026","Second Community Co-creation Workshop (COOL CRYMB)"],["1 Aug 2026","Tree Plantation Drive"],["4 – 6 Aug 2026","Second Year Membership Drive"],["12 – 18 Aug 2026","Anti-Ragging Week"],["21 Aug 2026","Bandhan Rewoven"],["9 – 12 Sep 2026","Visit to Palghar under COOL CRYMB"],["18 – 19 Sep 2026","Green Ganpati AI Challenge"],["19 Sep 2026","Nirmalya Event"],["27 Sep 2026","Beach Cleanup Drive"]];
+const projs=[["Solar-Assisted Smart Drip Irrigation","IoT & water conservation · East Lawn · 2025–26","Aarav Kulkarni (EXTC), Sneha Nair (COMP), Rohan Sawant (MECH)","Garden beds were watered on fixed schedules regardless of humidity or soil moisture, causing runoff and soggy roots.","An ESP32 with a capacitive soil moisture node, a 10W solar panel and LiFePO4 battery opens a 12V solenoid valve only when root-zone moisture drops below 28%.","Cut irrigation water on a 180 sq.m test bed by roughly 38% over two dry months while keeping sapling survival above 92%."],
+["Campus Solar Device Charging Station","Renewable energy · Prototype · 2025–26","Tanvi Deshmukh (ELEC), Pranav Joshi (MECH), Kabir Verma (IT)","Students in open courtyard seating had no off-grid outlets for phones or microcontroller kits during outdoor workshops.","A shaded timber-and-steel bench topped with two 100W panels, an MPPT charge controller and weatherproof USB-C PD and 5V ports.","Delivers up to 160W peak clean power in the afternoon and runs the club’s field megaphone and soil-testing kits."],
+["Rooftop Rainwater Percolation & First-Flush Model","Hydrology & civil design · Pilot · 2024–25","Meera Iyer (CIVIL), Siddharth Patil (CIVIL), Yashika Shah (AIML)","Mumbai’s intense downpours overwhelm storm drains near Thakur Village while borewells dip in April–May.","A working scale model and rooftop audit using ACWADAM guidelines: a first-flush diverter, dual gravel-sand-charcoal filter and recharge pit sizing calculator.","Presented to administration and informed desilting of two campus recharge pits capturing an estimated 1.4 lakh litres per monsoon."],
+["Optical & Inductive Smart Waste Segregator","Embedded systems & circularity · Lab tested · 2025–26","Devansh Mehta (COMP), Riya Tiwari (EXTC), Omkar Shinde (MECH)","Canteen and corridor bins receive mixed wet and dry waste, contaminating recyclable paper cups and PET bottles.","A moisture sensor, inductive coil and camera classifier on a Raspberry Pi tilt a servo chute into Wet, Dry-Recyclable and Metal compartments.","89% sorting accuracy across 400 canteen test items, with less cross-contaminated dry waste in trials."]];
+const chal=[["Carry a steel bottle & tiffin all week",25,"Zero waste","Skip single-use PET bottles and disposable containers at the canteen for 5 days."],["Water & mulch a campus sapling",35,"Plantation","Check a tagged sapling, clear weeds around its base and water it with leftover bottle water."],["Separate dry e-waste & paper at home",30,"Recycling","Collect dead batteries, cables and single-sided printouts for Upcycle Utsav drop-off."],["Report a dripping tap or idle lab AC",30,"Water & energy","Flag one leak or idle light/AC to maintenance or the Green Club."],["Walk or carpool from Kandivali / Thakur Village",20,"Low carbon","Replace solo auto/bike trips twice this week with walking, cycling or shared transit."]];
+const badges=[["🌱","First Plantation",35],["♻️","Recycling Hero",80],["💧","Water Saver",120]];
+const pins=[[525,130,"Plantation area","#2f8a4a","East Lawn Native Plantation Belt","Our primary campus tree-care stretch along the eastern perimeter, home to neem, bakul and jamun saplings in bamboo guards. 45+ young native saplings. Tip: check the smart irrigation moisture sensor box near the neem cluster."],[240,168,"Green zone","#5a9e3a","Central Courtyard & Solar Bench","A shaded courtyard seating area with the campus solar charging bench."],[200,72,"Water conservation","#2a7cb5","Academic Block B Rainwater Recharge Pit","Rooftop catchment feeds a percolation pit. Tracked using ACWADAM-guided recharge monitoring."],[105,178,"Waste point","#c8861c","Canteen Twin-Bin & Compost Bay","Wet and dry bins paired with a compost bay beside the canteen and workshop wing."],[240,262,"Waste point","#c8861c","Main Gate Nirmalya & E-Waste Drop","Drop-off point for festival flowers and e-waste during drives."],[240,222,"Green zone","#5a9e3a","Quadrangle Pollinator & Herb Patch","Pollinator herbs and native plants in the central quadrangle."]];
+const areas=["Tree Plantation & Care","Beach & SGNP Clean-ups","Nirmalya Se Navrachana","Upcycle Utsav & Craft","Water Audits & IoT Builds","Eco Cinema & Media"];
+
+function photo(n,e){const p=h("div","ph",e);const i=document.createElement("img");i.src="images/"+n+".png";i.alt="";i.onerror=()=>i.remove();p.appendChild(i);return p}
+focus.forEach((f,i)=>{const c=h("div","card");c.append(h("i",null,"0"+(i+1)),h("h3",null,f[0]),h("p",null,f[1]));$("#focus").appendChild(c)});
+collab.forEach(f=>{const c=h("div","card collab");c.append(h("h3",null,f[0]),h("p",null,f[1]));$("#collab").appendChild(c)});
+// initiatives
+function showInit(i){document.querySelectorAll("#ilist .chip").forEach((b,j)=>{b.classList.toggle("on",i===j);b.setAttribute("aria-selected",i===j)});
+ const a=inits[i],d=$("#idet");d.innerHTML="";const t=h("div");const tg=h("div","tags");tg.append(h("span","tag",a[1]),h("span","tag",a[2]));t.append(tg,h("h3",null,a[3]),h("p",null,a[4]));d.append(t,photo(a[5],a[0]))}
+inits.forEach((a,i)=>{const b=h("button","chip",a[3]);b.type="button";b.role="tab";b.onclick=()=>showInit(i);$("#ilist").appendChild(b)});showInit(0);
+// events
+let evMode="Upcoming";
+const today=new Date();today.setHours(0,0,0,0);
+function drawEv(){const g=$("#evs");g.innerHTML="";document.querySelectorAll("#evf .chip").forEach(b=>b.classList.toggle("on",b.textContent===evMode));
+ if(evMode!=="Past")evs.forEach(e=>{const [y,m,d]=e[0].split("-").map(Number),dt=new Date(y,m-1,d),n=Math.round((dt-today)/864e5);
+  const c=h("div","card ev");const tg=h("div","tags");tg.append(h("span","tag",e[2]),h("span","tag",n>0?"in "+n+" days":n===0?"today":"done"));
+  c.append(tg,h("h3",null,e[3]),h("div","m",dt.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})+" · "+e[1]),h("p",null,e[4]),h("p",null,e[5]));
+  const u=h("ul");e[6].forEach(x=>u.appendChild(h("li",null,x)));c.appendChild(u);
+  const f=h("div","ft");const a=h("a","btn","Register");a.href="#join";f.append(h("span",null,e[7]+" volunteer slots open"),a);c.appendChild(f);g.appendChild(c)});
+ if(evMode!=="Upcoming"){const c=h("div","card");c.style.gridColumn="1/-1";c.appendChild(h("h3",null,"Field log, 2026–27 so far"));const ol=h("ol","tl");ol.style.marginTop="14px";past.forEach(p=>{const li=h("li");li.append(h("time",null,p[0]),h("h3",null,p[1]));ol.appendChild(li)});c.appendChild(ol);g.appendChild(c)}}
+["Upcoming","Past","All"].forEach(k=>{const b=h("button","chip",k);b.type="button";b.onclick=()=>{evMode=k;drawEv()};$("#evf").appendChild(b)});drawEv();
+// projects
+const pk=["Problem","Solution","Results"];let pm=0;
+function drawPj(){document.querySelectorAll("#pf .chip").forEach((b,i)=>b.classList.toggle("on",i===pm));const g=$("#pj");g.innerHTML="";
+ projs.forEach(p=>{const c=h("div","card pr");c.append(h("h3",null,p[0]),h("div","m",p[1]));c.lastChild.style.cssText="color:var(--leaf);font-weight:600;font-size:.85rem";c.append(h("b",null,pk[pm]),h("p",null,p[3+pm]),h("div","tm","Team: "+p[2]));g.appendChild(c)})}
+pk.forEach((k,i)=>{const b=h("button","chip","Show: "+k);b.type="button";b.onclick=()=>{pm=i;drawPj()};$("#pf").appendChild(b)});drawPj();
+// team
+const team=[["Ms. Priyanka Deshmukh","Green Club Faculty Co-ordinator",""],["Krishna Tiwari","President","AI&ML D 31"],["Kumkum Tiwari","Vice President","CSE(CS) C 37"],["Tripti Vishwakarma","Documentation Coordinator","COMP D 45"],["Aryan Jaiswal","Campaign Coordinator","CSE(CS) A 58"],["Prince Singh","Inhouse Head","AI&ML D 7"],["Yug Jain","Inhouse Head","IT A 60"],["Aditya Bodake","Outreach Head","CSE(CS) A 17"],["Ayush Pundir","Outreach Head","E&TC B 17"],["Suyog Jain","Publication Head","CSE(CS) A 57"],["Dhairya Gandhi","Creative Head","IT A 35"],["Yatee Shetty","Creative Head","CSE(CS) C 9"],["Sanjana Bolepally","Creative Head","CSE(CS) A 20"],["Ritika Yadav","Social Media Manager","COMP D 54"],["Aryan Mahaskar","Social Media Manager","E&TC A 59"],["Shivani Rath","Social Media Manager","E&TC B 19"]];
+function drawTeam(q){const L=$("#tlist");L.innerHTML="";q=q.trim().toLowerCase();let c=0;
+ team.forEach((m,i)=>{if(q&&!(m[0]+" "+m[1]+" "+m[2]).toLowerCase().includes(q))return;c++;
+  const d=h("div","mem"+(i===0?" fac":""));d.appendChild(h("div","av",m[0].replace("Ms. ","").charAt(0)));
+  const t=h("div");t.append(h("b",null,m[0]),h("span",null,m[1]));if(m[2])t.appendChild(h("span",null,m[2]));d.appendChild(t);L.appendChild(d)});
+ $("#tnone").hidden=c>0}
+$("#tq").oninput=e=>drawTeam(e.target.value);drawTeam("");
+// challenges
+let done=[];try{done=JSON.parse(localStorage.getItem("gc-done")||"[]")}catch(e){}
+function saveC(){try{localStorage.setItem("gc-done",JSON.stringify(done))}catch(e){}}
+function drawC(){const L=$("#chl");L.innerHTML="";let p=0;
+ chal.forEach((c,i)=>{const on=done.includes(i);if(on)p+=c[1];const b=h("button","chip ch");b.type="button";b.setAttribute("aria-pressed",on);
+  const t=h("div");t.append(h("b",null,(on?"✓ ":"")+c[0]+"  +"+c[1]+" pts · "+c[2]),h("span",null,c[3]));b.appendChild(t);
+  b.onclick=()=>{done=on?done.filter(x=>x!==i):done.concat(i);saveC();drawC()};L.appendChild(b)});
+ $("#pts").textContent=p;$("#pbar").style.width=Math.min(100,p/140*100)+"%";
+ const g=$("#bdg");g.innerHTML="";badges.forEach(b=>{const c=h("div","card bd"+(p>=b[2]?" on":""));c.append(h("div",null,b[0]),h("h3",null,b[1]),h("p",null,p>=b[2]?"Unlocked":b[2]+" pts to unlock"));g.appendChild(c)})}
+$("#creset").onclick=()=>{done=[];saveC();drawC()};drawC();
+// map
+const NS="http://www.w3.org/2000/svg";
+function s(t,a,x){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x)e.textContent=x;return e}
+const sv=$("#svg");
+[[30,30,220,80,"Academic Block A & B"],[270,30,170,80,"Labs & Rooftop Catchment"],[30,140,150,80,"Canteen & Workshop"],[300,140,140,80,"Library & Auditorium"]].forEach(b=>{sv.append(s("rect",{x:b[0],y:b[1],width:b[2],height:b[3],rx:10,fill:"none",stroke:"var(--line)","stroke-width":2}),s("text",{x:b[0]+b[2]/2,y:b[1]+b[3]-10,"text-anchor":"middle","font-size":11,fill:"var(--mut)"},b[4]))});
+sv.append(s("rect",{x:465,y:20,width:115,height:230,rx:12,fill:"#2f8a4a",opacity:.22}),s("text",{x:522,y:240,"text-anchor":"middle","font-size":11,fill:"var(--mut)"},"East Lawn Belt"),s("ellipse",{cx:240,cy:195,rx:52,ry:44,fill:"none",stroke:"var(--line)","stroke-width":2,"stroke-dasharray":"5 4"}),s("rect",{x:20,y:292,width:560,height:40,rx:8,fill:"var(--line)"}),s("text",{x:300,y:316,"text-anchor":"middle","font-size":11,fill:"var(--mut)"},"SHYAMNARAYAN THAKUR MARG · MAIN ENTRY"));
+function pick(i){document.querySelectorAll(".pin").forEach((p,j)=>p.classList.toggle("on",i===j));const q=pins[i],d=$("#mdet");d.innerHTML="";const tg=h("div","tags");tg.appendChild(h("span","tag",q[2]));d.append(tg,h("h3",null,q[4]),h("p",null,q[5]));d.firstChild.nextSibling.style.margin="8px 0"}
+pins.forEach((p,i)=>{const g=s("g",{class:"pin",tabindex:0,role:"button","aria-label":p[4]});g.append(s("circle",{cx:p[0],cy:p[1],r:15,fill:p[3]}),s("text",{x:p[0],y:p[1]+5,"text-anchor":"middle"},i+1));g.onclick=()=>pick(i);g.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(i)}};sv.appendChild(g)});pick(0);
+// form
+const picked=new Set();
+areas.forEach(a=>{const b=h("button","chip",a);b.type="button";b.setAttribute("aria-pressed","false");b.onclick=()=>{const on=!picked.has(a);on?picked.add(a):picked.delete(a);b.setAttribute("aria-pressed",on)};$("#fa").appendChild(b)});
+const API="";
+$("#form").addEventListener("submit",async e=>{e.preventDefault();
+ const name=$("#fn").value.trim(),email=$("#fe").value.trim(),br=$("#fb").value,yr=$("#fy").value,err=$("#err"),btn=$("#send");
+ if(!name){err.textContent="Enter your name so we know who to welcome.";$("#fn").focus();return}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){err.textContent="Enter a valid email address.";$("#fe").focus();return}
+ if(!br){err.textContent="Choose your branch.";$("#fb").focus();return}
+ if(!yr){err.textContent="Choose your year.";$("#fy").focus();return}
+ err.textContent="Sending…";btn.disabled=true;
+ try{
+  const res=await fetch(API+"/api/join",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:name,email:email,branch:br,year:yr,phone:$("#fp").value.trim(),areas:Array.from(picked),message:$("#fm").value.trim()})});
+  let data={};try{data=await res.json()}catch(x){}
+  if(!res.ok){err.textContent=data.message||"Something went wrong. Try again.";btn.disabled=false;return}
+  const f=$("#form");f.className="ok";f.innerHTML="<h3></h3><p></p>";
+  f.querySelector("h3").textContent="Welcome, "+name.split(" ")[0]+"!";
+  f.querySelector("p").textContent=data.message||"Request received. Check your email."
+ }catch(x){err.textContent="Could not reach the server. Try again.";btn.disabled=false}
+});
+</script>
+</body>
+</html>
